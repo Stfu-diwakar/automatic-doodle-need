@@ -25,7 +25,6 @@
   }
 }
 
-/* Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -36,7 +35,7 @@
 
 ::-webkit-scrollbar-thumb {
   background-color: #52525b;
-  /* zinc-600 */
+
   border-radius: 9999px;
 }
 
